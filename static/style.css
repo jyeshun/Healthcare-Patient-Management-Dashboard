@@ -1,0 +1,438 @@
+/* Custom styling for Healthcare Dashboard */
+
+:root {
+    /* Light mode colors */
+    --bg-color: #f8f9fa;
+    --card-bg: #ffffff;
+    --text-color: #212529;
+    --text-muted: #6c757d;
+    --border-color: #e9ecef;
+    --table-hover: #f1f3f4;
+    --header-bg: linear-gradient(135deg, #56a0d3 0%, #0056b3 100%);
+    --primary-color: #007bff;
+    --primary-hover: #0056b3;
+}
+
+[data-theme="dark"] {
+    /* Dark mode colors */
+    --bg-color: #1a1a1a;
+    --card-bg: #2d2d2d;
+    --text-color: #ffffff;
+    --text-muted: #adb5bd;
+    --border-color: #495057;
+    --table-hover: #3a3a3a;
+    --header-bg: linear-gradient(135deg, #4a90c2 0%, #2c5aa0 100%);
+    --primary-color: #4dabf7;
+    --primary-hover: #339af0;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Theme toggle button */
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+    background: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.theme-toggle:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.theme-toggle .icon {
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+}
+
+/* Header styling */
+.bg-primary {
+    background: var(--header-bg) !important;
+}
+
+/* Card enhancements */
+.card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1) !important;
+}
+
+/* Table styling */
+#patients-table {
+    margin: 0;
+    background-color: var(--card-bg);
+    color: var(--text-color);
+}
+
+#patients-table th {
+    background-color: var(--bg-color);
+    border-top: none;
+    border-color: var(--border-color);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    color: var(--text-color) !important;
+    padding: 1rem 0.75rem;
+}
+
+#patients-table td {
+    padding: 0.75rem;
+    vertical-align: middle;
+    border-color: var(--border-color);
+    color: var(--text-color) !important;
+    background-color: var(--card-bg) !important;
+}
+
+#patients-table tbody tr {
+    background-color: var(--card-bg) !important;
+}
+
+#patients-table tbody tr:hover {
+    background-color: var(--table-hover) !important;
+    transition: background-color 0.15s ease-in-out;
+}
+
+/* Makes sure table text is visible in dark mode */
+[data-theme="dark"] #patients-table td {
+    color: #ffffff !important;
+    background-color: #2d2d2d !important;
+}
+
+[data-theme="dark"] #patients-table th {
+    color: #ffffff !important;
+    background-color: #1a1a1a !important;
+}
+
+[data-theme="dark"] #patients-table tbody tr {
+    background-color: #2d2d2d !important;
+}
+
+[data-theme="dark"] #patients-table tbody tr:hover {
+    background-color: #3a3a3a !important;
+}
+
+/* Search highlighting */
+mark {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-weight: 500;
+}
+
+[data-theme="dark"] mark {
+    background-color: #664d03;
+    color: #fff3cd;
+}
+
+/* Button enhancements */
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
+    border: none;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, var(--primary-hover) 0%, var(--primary-color) 100%);
+    transform: translateY(-1px);
+}
+
+.btn-outline-secondary {
+    border-color: var(--border-color);
+    color: var(--text-color);
+}
+
+.btn-outline-secondary:hover {
+    background-color: var(--border-color);
+    color: var(--text-color);
+}
+
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+}
+
+.btn-danger {
+    background-color: #e70219;
+    border-color: #e70219;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+}
+
+.btn-warning {
+    background-color: #43c0ff;
+    border-color: #43c0ff;
+    color: #212529;
+}
+
+.btn-warning:hover {
+    background-color: #0056b3;
+    border-color: #004085;
+    color: #ffffff;
+}
+
+/* Form controls */
+.form-control, .form-select {
+    background-color: #ffffff;
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    color: #212529;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: #ffffff;
+    border-color: var(--primary-color);
+    color: #212529;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.form-control::placeholder {
+    color: #6c757d;
+}
+
+/* Form labels */
+.form-label {
+    color: var(--text-color);
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+/* Card headers */
+.card-header {
+    background-color: var(--bg-color);
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-color);
+}
+
+.card-header h5 {
+    color: var(--text-color);
+}
+
+/* Select options - keep white background and black text */
+.form-select option {
+    background-color: #ffffff;
+    color: #212529;
+}
+
+/* Input autofill styling (keep white background and black text) */
+.form-control:-webkit-autofill,
+.form-control:-webkit-autofill:hover,
+.form-control:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0 1000px #ffffff inset;
+    -webkit-text-fill-color: #212529;
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Badge styling */
+.badge {
+    border-radius: 20px;
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+}
+
+/* Filter section */
+.filter-section {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Add patient form */
+.add-patient-form {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+/* Action buttons in table */
+.action-buttons {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+.action-buttons .btn {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+/* Modal styling */
+.modal-content {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.modal-footer {
+    border-top: 1px solid var(--border-color);
+}
+
+/* Text colors */
+.text-muted {
+    color: var(--text-muted) !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container-fluid {
+        padding: 0 15px;
+    }
+    
+    .d-flex.gap-2 {
+        flex-direction: column;
+        gap: 0.5rem !important;
+    }
+    
+    .btn-lg {
+        width: 100%;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+    
+    .theme-toggle {
+        top: 10px;
+        right: 10px;
+        width: 40px;
+        height: 40px;
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+}
+
+/* Loading animation */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255,255,255,.3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Custom scrollbar for table */
+.table-responsive::-webkit-scrollbar {
+    height: 8px;
+}
+
+.table-responsive::-webkit-scrollbar-track {
+    background: var(--bg-color);
+    border-radius: 4px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+    background: var(--border-color);
+    border-radius: 4px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb:hover {
+    background: var(--text-muted);
+}
+
+/* Icon styling */
+.fas, .far {
+    margin-right: 0.25rem;
+}
+
+/* Footer styling */
+hr {
+    margin: 2rem 0 1rem 0;
+    opacity: 0.3;
+    border-color: var(--border-color);
+}
+
+/* Collapsible sections */
+.collapse-toggle {
+    cursor: pointer;
+    user-select: none;
+}
+
+.collapse-toggle:hover {
+    opacity: 0.8;
+}
+
+/* Success and error messages */
+.alert {
+    border-radius: 8px;
+    border: none;
+}
+
+.alert-success {
+    background-color: rgb(44, 229, 87);
+    color: #ffffff;
+}
+
+[data-theme="dark"] .alert-success {
+    background-color: #209503;
+    color: #ffffff;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #9e0e1d;
+}
+
+[data-theme="dark"] .alert-danger {
+    background-color: #2c0b0e;
+    color: #f5c6cb;
+}

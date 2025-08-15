@@ -1,0 +1,10 @@
+patient_id,first_name,last_name,age,gender,phone
+101,Joe,Harris,32,Male,919-000-0001
+102,Jane,Smith,37,Female,919-000-0002
+103,Mike,Johnson,50,Male,919-000-0003
+104,Sarah,Williams,29,Female,919-000-0004
+105,David,Brown,62,Male,919-000-0005
+106,Harry,Allen,22,Male,648-000-0001
+107, Jerry, Wells,27, Male, 987-000-0000
+108, Zay, Parker,22, Male, 910-000-0000
+109, Jasmine, Jackson,21, Female, 987-000-0000

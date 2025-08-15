@@ -1,0 +1,10 @@
+patient_id,condition,last_visit,doctor,insurance
+101,Diabetes,2025-02-01,Dr. Johnson,BlueCross
+102,Hypertension,2025-02-03,Dr. Martinez,Aetna
+103,Asthma,2025-01-25,Dr. Johnson,Cigna
+104,Migraine,2025-02-10,Dr. Lee,UnitedHealth
+105,Arthritis,2025-01-30,Dr. Wilson,Medicare
+106,Asthma,2025-08-14,Dr. Alchemy,Duke Basic
+107, Diabetes, 2025-08-14, Dr. Lee, BlueCross
+108, Migraine, 2025-08-15, Dr. Anderson, UnitedHealth
+109, Asthma, 2025-08-15, Dr Martinez, BlueCross
